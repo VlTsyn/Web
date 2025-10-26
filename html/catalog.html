@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <title>Prototype</title>
+    <link href="../css/bootstrap.min.css" rel="stylesheet">
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <style>
+        .fixed-sidebar {
+            position: sticky;
+            top: 0;
+            height: 100vh;
+            overflow-y: auto;
+        }
+    </style>
+</head>
+<body>
+<div class="container-fluid d-flex flex-column min-vh-100">
+    <div class="row flex-fill">
+        <div class="col-2 bg-dark d-flex flex-column p-3 fixed-sidebar">
+            <div class="mb-4">
+                <h2 class="text-white d-flex align-items-center">
+                    <img src="../img/bootstrap.png" alt="Logo" width="70" height="70">
+                    Меню
+                </h2>
+            </div>
+            <div class="flex-fill p-2 border-top border-secondary">
+                <a class="d-block text-white py-2 text-decoration-none" href="../html/home.html">
+                    <img src="../img/house-door.svg" alt="House" width="30" height="30" class="me-2">
+                    Главная
+                </a>
+                <a class="d-block text-white py-2 text-decoration-none" href="../html/catalog.html">
+                    <img src="../img/grid.svg" alt="Grid" width="30" height="30" class="me-2">
+                    Каталог
+                </a>
+                <a class="d-block text-white py-2 text-decoration-none" href="../html/orders.html">
+                    <img src="../img/cart.svg" alt="Cart" width="30" height="30" class="me-2">
+                    Заказы
+                </a>
+                <a class="d-block text-white py-2 text-decoration-none" href="../html/contacts.html">
+                    <img src="../img/telephone.svg" alt="Phone" width="30" height="30" class="me-2">
+                    Контакты
+                </a>
+            </div>
+            <div class="dropdown mt-auto p-2 border-top border-secondary my-2">
+                <a class="text-white dropdown-toggle text-decoration-none" href="#" data-bs-toggle="dropdown">
+                    <img src="../img/person-circle.svg" alt="Cart" width="30" height="30" class="me-2">
+                    Пользователь
+                </a>
+                <ul class="dropdown-menu bg-secondary">
+                    <li><a class="dropdown-item text-white" href="#">Профиль</a></li>
+                    <li><a class="dropdown-item text-white" href="#">Выход</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="col-10 text-center mt-5">
+            <h1>Каталог</h1>
+            <div class="container overflow-hidden text-center">
+                <div class="row gy-5">
+                    <div class="col-6">
+                        <div class="p-3">
+                            <div class="card">
+                                <div class="ratio ratio-16x9 bg-secondary">
+                                    <h2>
+                                        <img src="" class="card-img-top text-white" alt="Thumbnail"
+                                             style="object-fit: cover;">
+                                    </h2>
+                                </div>
+                                <div class="card-body text-start">
+                                    <p class="card-text">Some quick example text to build on the card title and make up
+                                        the bulk of the card’s content.</p>
+                                    <div class="btn-group">
+                                        <a href="#" class="btn btn-secondary bg-light text-secondary">View</a>
+                                        <a href="#" class="btn btn-secondary bg-light text-secondary">Edit</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="p-3">
+                            <div class="card">
+                                <div class="ratio ratio-16x9 bg-secondary">
+                                    <h2>
+                                        <img src="" class="card-img-top text-white" alt="Thumbnail"
+                                             style="object-fit: cover;">
+                                    </h2>
+                                </div>
+                                <div class="card-body text-start">
+                                    <p class="card-text">Some quick example text to build on the card title and make up
+                                        the bulk of the card’s content.</p>
+                                    <div class="btn-group">
+                                        <a href="#" class="btn btn-secondary bg-light text-secondary">View</a>
+                                        <a href="#" class="btn btn-secondary bg-light text-secondary">Edit</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="p-3">
+                            <div class="card">
+                                <div class="ratio ratio-16x9 bg-secondary">
+                                    <h2>
+                                        <img src="" class="card-img-top text-white" alt="Thumbnail"
+                                             style="object-fit: cover;">
+                                    </h2>
+                                </div>
+                                <div class="card-body text-start">
+                                    <p class="card-text">Some quick example text to build on the card title and make up
+                                        the bulk of the card’s content.</p>
+                                    <div class="btn-group">
+                                        <a href="#" class="btn btn-secondary bg-light text-secondary">View</a>
+                                        <a href="#" class="btn btn-secondary bg-light text-secondary">Edit</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="p-3">
+                            <div class="card">
+                                <div class="ratio ratio-16x9 bg-secondary">
+                                    <h2>
+                                        <img src="" class="card-img-top text-white" alt="Thumbnail"
+                                             style="object-fit: cover;">
+                                    </h2>
+                                </div>
+                                <div class="card-body text-start">
+                                    <p class="card-text">Some quick example text to build on the card title and make up
+                                        the bulk of the card’s content.</p>
+                                    <div class="btn-group">
+                                        <a href="#" class="btn btn-secondary bg-light text-secondary">View</a>
+                                        <a href="#" class="btn btn-secondary bg-light text-secondary">Edit</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
